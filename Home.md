@@ -55,16 +55,3 @@ If you encounter any issues, consult the [Troubleshooting](Usage.md#troubleshoot
 - [Repository Home](https://github.com/nathanrish/youtube_audio_processor)
 - [Contribution Guidelines](CONTRIBUTING.md)
 ```
-
-### **Steps to Add This to Your Wiki**
-
-1. **Go to the Wiki**: Access the wiki section of your GitHub repository.
-2. **Create or Edit Page**:
-   - If creating a new page, click "New Page" and enter "Getting Started" as the title.
-   - If editing an existing page, select it from the list.
-3. **Paste the Content**: Copy the refined content above and paste it into the page editor.
-4. **Save the Page**: Click "Save Page" to apply your changes.
-
-### **Summary**
-
-This refined version ensures that the instructions are clear and well-formatted. If you have any more questions or need further adjustments, feel free to ask!
